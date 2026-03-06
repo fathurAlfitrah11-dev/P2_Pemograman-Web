@@ -26,3 +26,4 @@ return view('home', compact('nama', 'pekerjaan'));
         return view('contact'); 
     } 
 }
+
